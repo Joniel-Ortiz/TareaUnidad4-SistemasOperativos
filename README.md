@@ -16,7 +16,7 @@ Este es un programa simple que permite encriptar y desencriptar texto utilizando
 ## Como clonar el repositorio
 
 ```bash
-$ git clone https://github.com/your-username/your-repo.git
+$ git clone https://github.com/Joniel-Ortiz/TareaUnidad4-SistemasOperativos.git
 ```
 
 ## Imagenes del programa
